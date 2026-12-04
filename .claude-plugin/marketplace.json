@@ -1,6 +1,6 @@
 {
   "name": "menumou",
-  "description": "The official Menumou plugin for Claude.",
+  "description": "Menumou lets restaurant owners list their menus, search products, change prices, and add or remove products directly from ChatGPT.",
   "owner": {
     "name": "Kimvix L.P.",
     "url": "https://menumou.eu/en"
